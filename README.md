@@ -4,7 +4,7 @@
 
 Transformo dados de chamados de TI em dashboards e relatórios que a operação e a diretoria usam para decidir. Estruturei do zero a área de dados de duas operações nacionais de suporte, com média de 25 mil chamados por mês.
 
-### 👉 [Veja meu portfólio interativo](https://brendon2510.github.io)
+### 👉 [Veja meu portfólio interativo](https://brendonmatossantos.github.io)
 
 Dashboards que filtram ao clicar, books mensais completos e exemplos de DAX e SQL. Todos os dados dos painéis e books são fictícios.
 
@@ -31,4 +31,4 @@ Dashboards que filtram ao clicar, books mensais completos e exemplos de DAX e SQ
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/brendon-matos-santos-bbb6b8201) · [Portfólio](https://brendon2510.github.io)
+[LinkedIn](https://www.linkedin.com/in/brendon-matos-santos-bbb6b8201) · [Portfólio](https://brendonmatossantos.github.io)
